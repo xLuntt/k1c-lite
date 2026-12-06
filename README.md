@@ -1,6 +1,8 @@
 <div align="center">
 
-# <img src="docs/logo.svg" width="40" align="middle" alt=""> K1C Lite
+<img src="docs/logo.svg" width="96" alt="K1C Lite logo">
+
+# K1C Lite
 
 **Watch and control your Creality K1C from your phone — straight over your network, no cloud.**
 
