@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Guardrail for every commit (enable once per clone: git config core.hooksPath tools/hooks).
+# Runs when Dart code, android/ resources, assets or pubspec are staged. Live printer tests are skipped: K1C_HOST is
+# unset here, so a commit never talks to the printer.
+set -euo pipefail
+git diff --cached --name-only | grep -qE '^(lib|test|packages)/.*\.dart$|^android/|^assets/|^pubspec\.(yaml|lock)$|^analysis_options\.yaml$' || exit 0
+[ -f "$HOME/dev/env.sh" ] && source "$HOME/dev/env.sh" >/dev/null 2>&1
+echo "pre-commit: dart format / flutter analyze / flutter test"
+dart format --output=none --set-exit-if-changed lib test >/dev/null ||
+  { echo "pre-commit: run 'dart format lib test' (page_width 120)"; exit 1; }
+nice flutter analyze lib test --no-pub | tail -1 | grep -q "No issues found" ||
+  { nice flutter analyze lib test --no-pub; exit 1; }
+log="$(mktemp)"
+env -u K1C_HOST nice flutter test --no-pub --timeout 60s >"$log" 2>&1 || { grep -E "\[E\]|Expected|Actual|Error" "$log" | head -40; echo "pre-commit: tests failed (full log: $log)"; exit 1; }
+tail -1 "$log"; rm -f "$log"

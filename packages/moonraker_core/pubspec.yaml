@@ -1,0 +1,32 @@
+name: moonraker_core
+description: Pruned Moonraker core (JSON-RPC client + DTOs) vendored from Mobileraker 2.9.14 common/ (see docs/adr/0001).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+  flutter: '>=3.32.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web_socket_channel: ^3.0.3
+  dio: ^5.8.0+1
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.12.0
+  easy_localization: ^3.0.3
+  rxdart: ^0.28.0
+  stringr: ^1.2.1
+  collection: ^1.19.0
+  vector_math: ^2.1.4
+  hashlib: ^2.3.0
+  talker_flutter: ^5.1.16
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.6.0
+  freezed: ^3.2.0
+  json_serializable: ^6.9.5

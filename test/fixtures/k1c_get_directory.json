@@ -1,0 +1,645 @@
+{
+ "result": {
+  "dirs": [
+   {
+    "modified": 1794397771.885335,
+    "size": 4096,
+    "permissions": "rw",
+    "dirname": ".thumbs"
+   }
+  ],
+  "files": [
+   {
+    "permissions": "rw",
+    "filename": "Letters_PLA_1h55m0s.gcode",
+    "uuid": "6388342f-9a20-407c-9e68-c769585271e8",
+    "size": 3811306,
+    "modified": 1794397771.4613316,
+    "slicer": "Creality",
+    "slicer_version": "V7.3.1.6378",
+    "gcode_start_byte": 32593,
+    "gcode_end_byte": 3789517,
+    "layer_count": 334,
+    "object_height": 53.49,
+    "estimated_time": 6900,
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.16,
+    "first_layer_height": 0.2,
+    "first_layer_extr_temp": 220,
+    "first_layer_bed_temp": 50,
+    "chamber_temp": 35,
+    "filament_name": "Hyper PLA @Creality K1C 0.4 nozzle",
+    "filament_type": "PLA",
+    "filament_ids": "04001",
+    "filament_color": "#FFFFFF",
+    "filament_color_used": "25581.73",
+    "filament_total": 25581.7,
+    "filament_weight_total": 76.3,
+    "thumbnails": [
+     {
+      "width": 96,
+      "height": 96,
+      "size": 2223,
+      "relative_path": ".thumbs/Letters_PLA_1h55m0s-96x96.png"
+     },
+     {
+      "width": 300,
+      "height": 300,
+      "size": 9437,
+      "relative_path": ".thumbs/Letters_PLA_1h55m0s-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 1157,
+      "relative_path": ".thumbs/Letters_PLA_1h55m0s-48x48.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 7413,
+      "relative_path": ".thumbs/Letters_PLA_1h55m0s-195x195.png"
+     }
+    ],
+    "print_start_time": 1794397843,
+    "job_id": "00000c"
+   },
+   {
+    "permissions": "rw",
+    "filename": "3DBenchy_PLA_19m.gcode",
+    "uuid": "6a51b5b2-f9a4-41ed-b710-120863926b7b",
+    "size": 2513968,
+    "modified": 1761305272.392,
+    "slicer": "Creality",
+    "slicer_version": "V6.1.2.2458",
+    "gcode_start_byte": 24668,
+    "gcode_end_byte": 2497126,
+    "layer_count": 192,
+    "object_height": 48,
+    "estimated_time": 1158,
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.25,
+    "first_layer_height": 0.2,
+    "first_layer_extr_temp": 210,
+    "first_layer_bed_temp": 50,
+    "chamber_temp": 0,
+    "filament_name": "Hyper PLA @Creality K1C 0.4 nozzle",
+    "filament_type": "PLA",
+    "filament_ids": "01001",
+    "filament_color": "#00FF00",
+    "filament_color_used": "3670.81",
+    "filament_total": 3670.81,
+    "filament_weight_total": 10.95,
+    "thumbnails": [
+     {
+      "width": 96,
+      "height": 96,
+      "size": 2715,
+      "relative_path": ".thumbs/3DBenchy_PLA_19m-96x96.png"
+     },
+     {
+      "width": 300,
+      "height": 300,
+      "size": 13223,
+      "relative_path": ".thumbs/3DBenchy_PLA_19m-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 996,
+      "relative_path": ".thumbs/3DBenchy_PLA_19m-48x48.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 7833,
+      "relative_path": ".thumbs/3DBenchy_PLA_19m-195x195.png"
+     }
+    ],
+    "print_start_time": 1794158222,
+    "job_id": "000002"
+   },
+   {
+    "modified": 1794170819.242294,
+    "size": 0,
+    "permissions": "rw",
+    "filename": "9292f701aec59d79df5a01df0d82a6e2.gcode.gz"
+   },
+   {
+    "permissions": "rw",
+    "filename": "crealityk1z-axisdustcoverr.stl_PLA_11m4s.gcode",
+    "uuid": "1535938f-5e87-42dc-a2fd-eb1f8b05a312",
+    "size": 473775,
+    "modified": 1794226023.62613,
+    "slicer": "Creality",
+    "slicer_version": "V6.3.0.3420",
+    "gcode_start_byte": 10717,
+    "gcode_end_byte": 456645,
+    "layer_count": 36,
+    "object_height": 7.17,
+    "estimated_time": 664,
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.2,
+    "first_layer_height": 0.2,
+    "first_layer_extr_temp": 230,
+    "first_layer_bed_temp": 50,
+    "chamber_temp": 35,
+    "filament_name": "Hyper PLA @Creality K1C 0.4 nozzle",
+    "filament_type": "PLA",
+    "filament_ids": "04001",
+    "filament_color": "#26A69A",
+    "filament_color_used": "1796.21",
+    "filament_total": 1796.21,
+    "filament_weight_total": 5.36,
+    "thumbnails": [
+     {
+      "width": 96,
+      "height": 96,
+      "size": 1171,
+      "relative_path": ".thumbs/crealityk1z-axisdustcoverr.stl_PLA_11m4s-96x96.png"
+     },
+     {
+      "width": 300,
+      "height": 300,
+      "size": 3786,
+      "relative_path": ".thumbs/crealityk1z-axisdustcoverr.stl_PLA_11m4s-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 782,
+      "relative_path": ".thumbs/crealityk1z-axisdustcoverr.stl_PLA_11m4s-48x48.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 3844,
+      "relative_path": ".thumbs/crealityk1z-axisdustcoverr.stl_PLA_11m4s-195x195.png"
+     }
+    ],
+    "print_start_time": 1794226356,
+    "job_id": "000005"
+   },
+   {
+    "modified": 1794179809.7440336,
+    "size": 0,
+    "permissions": "rw",
+    "filename": "2d7bdab3a5384c4208170b246c7f44c8.gcode.gz"
+   },
+   {
+    "modified": 1794171559.5272515,
+    "size": 0,
+    "permissions": "rw",
+    "filename": "048d080a34c4612150314f42ffec98dd.gcode.gz"
+   },
+   {
+    "modified": 1794180069.9593012,
+    "size": 0,
+    "permissions": "rw",
+    "filename": "3ce40d6f1cb1f86140f194f3329bf85b.gcode.gz"
+   },
+   {
+    "permissions": "rw",
+    "filename": "Flexi-Rex_PLA_38m19s.gcode",
+    "uuid": "d217cb08-4dc5-489b-beb6-9fa3dcaa7951",
+    "size": 3886109,
+    "modified": 1761305272.776,
+    "slicer": "Creality",
+    "slicer_version": "V6.0.4.1793",
+    "gcode_start_byte": 18089,
+    "gcode_end_byte": 3869645,
+    "layer_count": 65,
+    "object_height": 13,
+    "estimated_time": 2299,
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.2,
+    "first_layer_height": 0.2,
+    "first_layer_extr_temp": 220,
+    "first_layer_bed_temp": 50,
+    "chamber_temp": 0,
+    "filament_name": "Hyper PLA @Creality K1C 0.4 nozzle",
+    "filament_type": "PLA",
+    "filament_ids": "01001",
+    "filament_color": "#C0C0C0",
+    "filament_color_used": "5007.33",
+    "filament_total": 5007.33,
+    "filament_weight_total": 14.93,
+    "thumbnails": [
+     {
+      "width": 96,
+      "height": 96,
+      "size": 2529,
+      "relative_path": ".thumbs/Flexi-Rex_PLA_38m19s-96x96.png"
+     },
+     {
+      "width": 300,
+      "height": 300,
+      "size": 9770,
+      "relative_path": ".thumbs/Flexi-Rex_PLA_38m19s-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 1238,
+      "relative_path": ".thumbs/Flexi-Rex_PLA_38m19s-48x48.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 8742,
+      "relative_path": ".thumbs/Flexi-Rex_PLA_38m19s-195x195.png"
+     }
+    ],
+    "print_start_time": null,
+    "job_id": null
+   },
+   {
+    "permissions": "rw",
+    "filename": "Body2_PLA_55m31s.gcode",
+    "uuid": "67f58b66-028d-424a-bba5-ef094220038d",
+    "size": 1614136,
+    "modified": 1794319243.2770364,
+    "slicer": "Creality",
+    "slicer_version": "V7.3.1.6378",
+    "gcode_start_byte": 24884,
+    "gcode_end_byte": 1592403,
+    "layer_count": 388,
+    "object_height": 50,
+    "estimated_time": 3331,
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.2,
+    "first_layer_height": 0.2,
+    "first_layer_extr_temp": 220,
+    "first_layer_bed_temp": 50,
+    "chamber_temp": 0,
+    "filament_name": "Hyper PLA @Creality K1C 0.4 nozzle",
+    "filament_type": "PLA",
+    "filament_ids": "01001",
+    "filament_color": "#000000",
+    "filament_color_used": "4264.27",
+    "filament_total": 4264.27,
+    "filament_weight_total": 12.72,
+    "thumbnails": [
+     {
+      "width": 96,
+      "height": 96,
+      "size": 1791,
+      "relative_path": ".thumbs/Body2_PLA_55m31s-96x96.png"
+     },
+     {
+      "width": 300,
+      "height": 300,
+      "size": 6287,
+      "relative_path": ".thumbs/Body2_PLA_55m31s-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 985,
+      "relative_path": ".thumbs/Body2_PLA_55m31s-48x48.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 5659,
+      "relative_path": ".thumbs/Body2_PLA_55m31s-195x195.png"
+     }
+    ],
+    "print_start_time": 1794322875,
+    "job_id": "00000b"
+   },
+   {
+    "permissions": "rw",
+    "filename": "Logo filament barrel base_Hyper PLA_54m.gcode",
+    "uuid": "ec086310-7f70-463d-bee8-df4b9be14db8",
+    "size": 5609034,
+    "modified": 1761305273.104,
+    "slicer": "Creality",
+    "slicer_version": "V4.3.8.6660",
+    "gcode_start_byte": 52961,
+    "gcode_end_byte": 5609017,
+    "layer_count": 100,
+    "object_height": 20.401,
+    "estimated_time": 3294,
+    "first_layer_extr_temp": 220,
+    "first_layer_bed_temp": 45,
+    "filament_name": "Hyper PLA_1.75",
+    "filament_type": "PLA",
+    "filament_weight_total": 1000,
+    "thumbnails": [
+     {
+      "width": 300,
+      "height": 300,
+      "size": 15546,
+      "relative_path": ".thumbs/Logo filament barrel base_Hyper PLA_54m-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 1150,
+      "relative_path": ".thumbs/Logo filament barrel base_Hyper PLA_54m-48x48.png"
+     },
+     {
+      "width": 96,
+      "height": 96,
+      "size": 3251,
+      "relative_path": ".thumbs/Logo filament barrel base_Hyper PLA_54m-96x96.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 8760,
+      "relative_path": ".thumbs/Logo filament barrel base_Hyper PLA_54m-195x195.png"
+     }
+    ],
+    "print_start_time": null,
+    "job_id": null
+   },
+   {
+    "permissions": "rw",
+    "filename": "PTFE Holder V3.stl_PLA_49m3s.gcode",
+    "uuid": "bc90448d-877a-47be-ad35-d1fb9ea717f4",
+    "size": 4346751,
+    "modified": 1794219365.4064636,
+    "slicer": "Creality",
+    "slicer_version": "V6.3.0.3420",
+    "gcode_start_byte": 25033,
+    "gcode_end_byte": 4326365,
+    "layer_count": 122,
+    "object_height": 9.9,
+    "estimated_time": 2943,
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.08,
+    "first_layer_height": 0.2,
+    "first_layer_extr_temp": 220,
+    "first_layer_bed_temp": 50,
+    "chamber_temp": 0,
+    "filament_name": "Hyper PLA @Creality K1C 0.4 nozzle",
+    "filament_type": "PLA;PLA;PLA;PLA;PETG",
+    "filament_ids": "01001;01001;01001;01001;00003",
+    "filament_color": "#0B450B;;;;",
+    "filament_color_used": "1869.78, 0.00, 0.00, 0.00, 0.00",
+    "filament_total": 1869.78,
+    "filament_weight_total": 5.58,
+    "thumbnails": [
+     {
+      "width": 96,
+      "height": 96,
+      "size": 2653,
+      "relative_path": ".thumbs/PTFE Holder V3.stl_PLA_49m3s-96x96.png"
+     },
+     {
+      "width": 300,
+      "height": 300,
+      "size": 11270,
+      "relative_path": ".thumbs/PTFE Holder V3.stl_PLA_49m3s-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 1271,
+      "relative_path": ".thumbs/PTFE Holder V3.stl_PLA_49m3s-48x48.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 8656,
+      "relative_path": ".thumbs/PTFE Holder V3.stl_PLA_49m3s-195x195.png"
+     }
+    ],
+    "print_start_time": 1794219430,
+    "job_id": "000003"
+   },
+   {
+    "permissions": "rw",
+    "filename": "Delta filament barrel base_Hyper PLA_49m.gcode",
+    "uuid": "c3189ac4-8c6e-436e-83db-76c4f64f77d7",
+    "size": 6915587,
+    "modified": 1761305273.5,
+    "slicer": "Creality",
+    "slicer_version": "V4.3.8.6660",
+    "gcode_start_byte": 82556,
+    "gcode_end_byte": 6915570,
+    "layer_count": 90,
+    "object_height": 20.401,
+    "estimated_time": 2947,
+    "first_layer_extr_temp": 220,
+    "first_layer_bed_temp": 45,
+    "filament_name": "Hyper PLA_1.75",
+    "filament_type": "PLA",
+    "filament_weight_total": 1000,
+    "thumbnails": [
+     {
+      "width": 300,
+      "height": 300,
+      "size": 25080,
+      "relative_path": ".thumbs/Delta filament barrel base_Hyper PLA_49m-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 1887,
+      "relative_path": ".thumbs/Delta filament barrel base_Hyper PLA_49m-48x48.png"
+     },
+     {
+      "width": 96,
+      "height": 96,
+      "size": 4890,
+      "relative_path": ".thumbs/Delta filament barrel base_Hyper PLA_49m-96x96.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 13287,
+      "relative_path": ".thumbs/Delta filament barrel base_Hyper PLA_49m-195x195.png"
+     }
+    ],
+    "print_start_time": 253,
+    "job_id": "000003"
+   },
+   {
+    "permissions": "rw",
+    "filename": "multimeter-probe-tweezer.stl_PLA_10m37s.gcode",
+    "uuid": "6328ca76-68b7-4408-8228-a47f6f2d7b2c",
+    "size": 536569,
+    "modified": 1794224163.3881621,
+    "slicer": "Creality",
+    "slicer_version": "V6.3.0.3420",
+    "gcode_start_byte": 9325,
+    "gcode_end_byte": 516596,
+    "layer_count": 57,
+    "object_height": 11.37,
+    "estimated_time": 637,
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.2,
+    "first_layer_height": 0.2,
+    "first_layer_extr_temp": 230,
+    "first_layer_bed_temp": 50,
+    "chamber_temp": 35,
+    "filament_name": "Hyper PLA @Creality K1C 0.4 nozzle",
+    "filament_type": "PLA;PLA;PETG;ASA",
+    "filament_ids": "00001;00001;00003;00007",
+    "filament_color": "#000000;;;",
+    "filament_color_used": "1999.67, 0.00, 0.00, 0.00",
+    "filament_total": 1999.67,
+    "filament_weight_total": 6.01,
+    "thumbnails": [
+     {
+      "width": 96,
+      "height": 96,
+      "size": 1214,
+      "relative_path": ".thumbs/multimeter-probe-tweezer.stl_PLA_10m37s-96x96.png"
+     },
+     {
+      "width": 300,
+      "height": 300,
+      "size": 4236,
+      "relative_path": ".thumbs/multimeter-probe-tweezer.stl_PLA_10m37s-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 772,
+      "relative_path": ".thumbs/multimeter-probe-tweezer.stl_PLA_10m37s-48x48.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 4301,
+      "relative_path": ".thumbs/multimeter-probe-tweezer.stl_PLA_10m37s-195x195.png"
+     }
+    ],
+    "print_start_time": 1794224244,
+    "job_id": "000004"
+   },
+   {
+    "modified": 1794170903.1542943,
+    "size": 0,
+    "permissions": "rw",
+    "filename": "300e30b2917bcbd84c2bd9ee15f58cb8.gcode.gz"
+   },
+   {
+    "permissions": "rw",
+    "filename": "Leadscrew Guards.step_PLA_23m37s.gcode",
+    "uuid": "b1f7d82f-b387-47b0-ba70-98f572fb1adf",
+    "size": 1817869,
+    "modified": 1794229000.112197,
+    "slicer": "Creality",
+    "slicer_version": "V6.3.0.3420",
+    "gcode_start_byte": 24282,
+    "gcode_end_byte": 1798192,
+    "layer_count": 78,
+    "object_height": 14,
+    "estimated_time": 1417,
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.2,
+    "first_layer_height": 0.2,
+    "first_layer_extr_temp": 220,
+    "first_layer_bed_temp": 50,
+    "chamber_temp": 0,
+    "filament_name": "Hyper PLA @Creality K1C 0.4 nozzle",
+    "filament_type": "PLA;PETG;PLA;PLA",
+    "filament_ids": "01001;00003;01001;01001",
+    "filament_color": ";;;#FFFFFF",
+    "filament_color_used": "0.00, 0.00, 0.00, 1668.75",
+    "filament_total": 1668.75,
+    "filament_weight_total": 4.98,
+    "thumbnails": [
+     {
+      "width": 96,
+      "height": 96,
+      "size": 2191,
+      "relative_path": ".thumbs/Leadscrew Guards.step_PLA_23m37s-96x96.png"
+     },
+     {
+      "width": 300,
+      "height": 300,
+      "size": 10208,
+      "relative_path": ".thumbs/Leadscrew Guards.step_PLA_23m37s-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 953,
+      "relative_path": ".thumbs/Leadscrew Guards.step_PLA_23m37s-48x48.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 7919,
+      "relative_path": ".thumbs/Leadscrew Guards.step_PLA_23m37s-195x195.png"
+     }
+    ],
+    "print_start_time": 1794229078,
+    "job_id": "000008"
+   },
+   {
+    "modified": 1794177556.7743738,
+    "size": 0,
+    "permissions": "rw",
+    "filename": "7a0f65a96dff1006cb415c794a1035db.gcode.gz"
+   },
+   {
+    "modified": 1794179967.1955905,
+    "size": 0,
+    "permissions": "rw",
+    "filename": "9fc97a5a4f57d6c668c001d63ede1116.gcode.gz"
+   },
+   {
+    "permissions": "rw",
+    "filename": "600S-TEST_Hyper PLA_7m.gcode",
+    "uuid": "cea1802f-c67d-4e6f-aa94-b92600c9253e",
+    "size": 2573564,
+    "modified": 1761305272.54,
+    "slicer": "Creality",
+    "slicer_version": "V4.3.3.5393",
+    "gcode_start_byte": 17739,
+    "gcode_end_byte": 2573548,
+    "layer_count": 199,
+    "object_height": 20.056,
+    "estimated_time": 470,
+    "first_layer_extr_temp": 240,
+    "first_layer_bed_temp": 60,
+    "filament_color_used": "2.86",
+    "filament_total": 2.85864,
+    "thumbnails": [
+     {
+      "width": 300,
+      "height": 300,
+      "size": 4647,
+      "relative_path": ".thumbs/600S-TEST_Hyper PLA_7m-300x300.png"
+     },
+     {
+      "width": 48,
+      "height": 48,
+      "size": 370,
+      "relative_path": ".thumbs/600S-TEST_Hyper PLA_7m-48x48.png"
+     },
+     {
+      "width": 96,
+      "height": 96,
+      "size": 1006,
+      "relative_path": ".thumbs/600S-TEST_Hyper PLA_7m-96x96.png"
+     },
+     {
+      "width": 195,
+      "height": 195,
+      "size": 2563,
+      "relative_path": ".thumbs/600S-TEST_Hyper PLA_7m-195x195.png"
+     }
+    ],
+    "print_start_time": null,
+    "job_id": null
+   }
+  ],
+  "disk_usage": {
+   "total": 6846967808,
+   "used": 319905792,
+   "free": 6157492224
+  },
+  "root_info": {
+   "name": "gcodes",
+   "permissions": "rw"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+# Reverse-engineering artifacts of Creality Cloud Lite (jadx, apktool, blutter, extracted assets) are never committed
+re/
+*.apk
+*.xapk
+
+# Flutter/Dart build output and tool caches (generated; never versioned)
+build/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/build/
+android/.gradle/
+android/app/.cxx/
+android/local.properties
+android/key.properties
+*.jks
+
+# Python bytecode (tools/)
+__pycache__/
+*.pyc
+
+# Windows download metadata
+*:Zone.Identifier
+
+# IDE state tied to this machine (absolute paths, open editors)
+.idea/workspace.xml
+.idea/libraries/

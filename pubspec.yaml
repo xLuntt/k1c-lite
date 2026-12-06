@@ -1,0 +1,41 @@
+name: k1c_lite
+description: "K1C Lite — LAN-only Creality K1C app (look-alike of Creality Cloud Lite)."
+publish_to: 'none'
+version: 1.0.0+6
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  moonraker_core:
+    path: packages/moonraker_core
+  flutter_riverpod: ^3.0.0
+  shared_preferences: ^2.3.0
+  uuid: ^4.5.1
+  rxdart: ^0.28.0
+  # Patched: H264 decoded only by Android software decoders (ADR 0003)
+  flutter_webrtc:
+    path: packages/flutter_webrtc
+  http: ^1.2.0
+  flutter_local_notifications: ^22.0.0
+  flutter_foreground_task: ^11.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/design/
+    - assets/rolo/
+    - assets/fonts/MDI-LICENSE.md
+    - assets/licenses/MOBILERAKER-PRO-LICENSE.md
+  fonts:
+    # Pictogrammers MDI webfont 7.4.47 (@mdi/font, Apache 2.0); icons picked in lib/ui/k1c_icons.dart
+    - family: MDI
+      fonts:
+        - asset: assets/fonts/materialdesignicons-webfont.ttf
