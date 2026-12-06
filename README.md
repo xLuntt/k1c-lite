@@ -8,14 +8,6 @@
 ![Platform](https://img.shields.io/badge/arm64-only-555)
 ![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-orange)
 
-<br>
-
-<img src="docs/screenshots/devices.png" width="160" alt="Printers">
-<img src="docs/screenshots/workbench.png" width="160" alt="Workbench with live camera">
-<img src="docs/screenshots/controls.png" width="160" alt="Controls">
-<img src="docs/screenshots/xyz.png" width="160" alt="XYZ jog">
-<img src="docs/screenshots/filament.png" width="160" alt="Filament spool">
-
 </div>
 
 ## 🎯 Why
@@ -47,6 +39,23 @@ No account, no cloud, no data leaving your network.
 | **Themes** | Accent colour choices |
 
 Full map (feature → files → tests): [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+
+## 📱 Screenshots
+
+<details>
+<summary><b>Click to show</b></summary>
+
+<br>
+
+<p align="center">
+<img src="docs/screenshots/devices.png" width="220" alt="Printers">
+<img src="docs/screenshots/workbench.png" width="220" alt="Workbench with live camera">
+<img src="docs/screenshots/controls.png" width="220" alt="Controls">
+<img src="docs/screenshots/xyz.png" width="220" alt="XYZ jog">
+<img src="docs/screenshots/filament.png" width="220" alt="Filament spool">
+</p>
+
+</details>
 
 ## 🗺️ Roadmap
 
